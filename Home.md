@@ -4,6 +4,7 @@ When the user opens the app, the list of flights departing from the selected air
 
 <img src="https://github.com/PaoloCaldera/flightSearch/blob/bc68c979bc0e0612250066795c55717adc871547/wiki/Flights_Favorite_01.png" alt="Flights_Favorite" width="250"/>
 <img src="https://github.com/PaoloCaldera/flightSearch/blob/bc68c979bc0e0612250066795c55717adc871547/wiki/Flights_01.png" alt="Flights" width="250"/>
+<br>
 <img src="https://github.com/PaoloCaldera/flightSearch/blob/bc68c979bc0e0612250066795c55717adc871547/wiki/Favorite_Dialog_01.png" alt="Favorite_add" width="250"/>
 <img src="https://github.com/PaoloCaldera/flightSearch/blob/bc68c979bc0e0612250066795c55717adc871547/wiki/Favorite_Dialog_02.png" alt="Favorite_remove" width="250"/>
 <br><br>
