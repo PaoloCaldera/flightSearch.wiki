@@ -10,8 +10,10 @@ When the user opens the app, the list of flights departing from the selected air
 <br><br>
 
 By tapping the search bar, the user lands on the second screen to make a selection of the departure airport, or even clear an existing selection. The search results are again sorted according to the daily number of passengers related to each airport.
+A very interesting feature of this application is the possibility to use the microphone for recording a speech. If the user taps the microphone icon, a dialog appears and the user is suggested to say something. The user's words are then converted into a text and displayed as input text in the search bar.
+Here is an example with the user saying the word "inter".
 
 <img src="https://github.com/PaoloCaldera/flightSearch/blob/bc68c979bc0e0612250066795c55717adc871547/wiki/Search_01.png" alt="Search" width="250"/>
 <br><br>
 
-A very interesting feature of this application is the possibility to use the microphone for recording a speech. If the user taps the microphone icon, a dialog appears and the user is suggested to say something. The user's words are then converted into a text and displayed as input text in the search bar.
+
